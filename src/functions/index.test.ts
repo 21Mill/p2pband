@@ -536,7 +536,7 @@ describe('processEvent link', () => {
         ['source', orderLink],
       ])
     ).toBe(
-      `https://mostro.network/app/#/order_link?link=mostro%3A7fde3d48-2882-4c83-8199-f9dca31d9078%3Frelays%3Dwss%3A%2F%2Frelay.mostro.network%2Cwss%3A%2F%2Fnos.lol%26mostro%3D${MOSTRO_MAIN}`
+      `https://app.mostro.network/#/order_link?link=mostro%3A7fde3d48-2882-4c83-8199-f9dca31d9078%3Frelays%3Dwss%3A%2F%2Frelay.mostro.network%2Cwss%3A%2F%2Fnos.lol%26mostro%3D${MOSTRO_MAIN}`
     );
   });
 

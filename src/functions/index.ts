@@ -61,7 +61,7 @@ export const calculateAverageRates = (
 // Mostro order links use the mostro: scheme, which only native apps can open.
 const toWebLink = (link: string): string =>
   link.startsWith('mostro:')
-    ? `https://mostro.network/app/#/order_link?link=${encodeURIComponent(link)}`
+    ? `https://app.mostro.network/#/order_link?link=${encodeURIComponent(link)}`
     : link;
 
 // Function to process raw Nostr events into the format needed for the table
